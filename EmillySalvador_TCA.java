@@ -8,23 +8,21 @@ public class EmillySalvador_TCA{
         int numRandom = BibliotecaTCA.sortearComProbabilidades(chances);//sorteia o lugar(0,1,2,3) não a % !!;
         char frutaSorteada = ' ';
         int pontosAdicionar = 0;
-        int cor;
 
-        
         if(numRandom == 0){
             frutaSorteada = 'A';//Açaí
             pontosAdicionar = 1;
- //           cor = 135;
+ 
 
         } else if (numRandom == 1){
             frutaSorteada = 'M';//melancia
             pontosAdicionar = 2;
-//            cor = 196;
+
 
         } else if (numRandom == 2){
             frutaSorteada = 'K';//kiwi
             pontosAdicionar = +3;
-//            cor = 22;
+
 
         } else {
             frutaSorteada = 'L';//laranja
@@ -56,7 +54,6 @@ public class EmillySalvador_TCA{
     int [] posFruta = {0,0,0};// o ultimo zero é o valor da fruta/ pontos adicionar no metodo randomFruta...
     int tamanhoCobra = 3;
     int pontuacao = 0;
-    int velocidade = 150; 
     int []snakeLinha = new int [648];
     int []snakeColuna = new int [648];
     int linhaFruta = 0;
@@ -203,10 +200,6 @@ public class EmillySalvador_TCA{
             if (snakeLinha[0]==linhaFruta&&snakeColuna[0]==colunaFruta){
                 BibliotecaTCA.tocarSom("/media/aluno/DF71-085B/TCA_EmillySalvador/som/pou-comendo-adjusted.wav", false);
                 frutaNoTabuleiro = false;
-
-            if (velocidade > 50) {
-                velocidade -= 5; // Diminui 5ms a cada fruta (fica gradual e não injogável)
-            }
                     
                 if (posFruta[2] == 6) {
                     if(tamanhoCobra-3<1){
