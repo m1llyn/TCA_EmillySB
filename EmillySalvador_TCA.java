@@ -37,7 +37,6 @@ public class EmillySalvador_TCA{
         } while (tabuleiro[linhaFruta][colunaFruta] != ' ');
 
         // Coloca a fruta direto na matriz
-        tabuleiro[linhaFruta][colunaFruta] = mudarCor(cor);
         tabuleiro[linhaFruta][colunaFruta] = frutaSorteada;
 
         return new int[]{linhaFruta, colunaFruta, pontosAdicionar};
@@ -249,7 +248,7 @@ public class EmillySalvador_TCA{
 
             tabuleiro[linhaCauda][colunaCauda]=' ';
 
-            BibliotecaTCA.esperar(velocidade);
+            BibliotecaTCA.esperar(150);
 
             }
 
