@@ -253,7 +253,7 @@ public class EmillySalvador_TCA{
 
             }
 
-        }
+    }
 
         WOW.mudarCor(WOW.COR_PADRAO);
     }   
